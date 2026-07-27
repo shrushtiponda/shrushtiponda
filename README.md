@@ -1,111 +1,181 @@
-<h1 align="center">Hi 👋, I'm Shrushti Ponda</h1>
+# <h1 align="center">Hi 👋, I'm Shrushti Ponda</h1>
 
 <h3 align="center">
-Backend API Developer | Node.js | Express.js | MongoDB
+Node.js Backend Developer | Express.js | MongoDB | REST APIs
 </h3>
 
----
+<p align="center">
+Building secure, scalable and production-ready backend applications.
+</p>
 
-## 👩‍💻 About Me
+<p align="center">
 
-'m available for freelance backend development, API integrations, bug fixing, and remote backend opportunities.
+![](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
+![](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+![](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
+![](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge)
+![](https://img.shields.io/badge/JWT-black?style=for-the-badge\&logo=jsonwebtokens)
+![](https://img.shields.io/badge/bcrypt.js-4B8BBE?style=for-the-badge)
+![](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
 
-I enjoy building scalable backend systems, REST APIs, authentication modules, and database-driven applications.
-
-I'm currently looking for:
-
-- Remote Backend Developer roles
-- Freelance Backend Projects
-- Long-term Remote Opportunities
-
----
-
-## 🚀 Tech Stack
-
-### Backend
-
-- ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) 
-- ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Database
-
-- ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-- Mongoose
-
-### Tools
-
-- Git
-- GitHub
-- Postman
-- VS Code
+</p>
 
 ---
 
-## 💼 Services
+# 👩‍💻 What I Do
 
-✔ REST API Development
+I'm a Backend Developer specialising in **Node.js**, **Express.js**, and **MongoDB**.
 
-✔ JWT Authentication
+I build secure, maintainable and production-ready REST APIs with a strong focus on clean architecture and scalable backend systems.
 
-✔ MongoDB Database Design
+### My expertise includes
 
-✔ API Integration
+* REST API Development
+* JWT Authentication
+* Role-based Authorization
+* Request Validation
+* Global Error Handling
+* MongoDB Database Design
+* MVC Architecture
+* Secure Password Hashing
 
-✔ Bug Fixing
+I'm currently available for:
 
-✔ Backend Maintenance
-
----
-
-## 📌 Featured Project
-
-### Notes API
-
-RESTful Notes API built with Node.js, Express.js and MongoDB.
-
-Features:
-
-- JWT Authentication
-- CRUD Operations
-- MVC Architecture
-- Error Handling
-- MongoDB Integration
-
-Repository:
-
-https://github.com/shrushtiponda/notes-api
+* Backend API Development
+* API Integrations
+* Feature Development
+* Bug Fixing
+* Remote Freelance Projects
 
 ---
 
-## 🌱 Currently Learning
+# 🚀 Tech Stack
 
-- System Design
-- Scalable Backend Architecture
-- Performance Optimization
+## Backend
+
+* Node.js
+* Express.js
+* JavaScript (ES6+)
+
+## Database
+
+* MongoDB
+* Mongoose
+
+## Authentication & Security
+
+* JWT
+* bcrypt.js
+
+## Tools
+
+* Git
+* GitHub
+* Postman
+* VS Code
 
 ---
 
-## 📫 Connect
+# 💼 Professional Experience
 
-LinkedIn:
+## Backend Developer (Freelance)
 
-https://www.linkedin.com/in/shrushtiponda/
+Worked on an **AI-powered Restaurant Management System**.
 
-GitHub:
+### Responsibilities
 
-https://github.com/shrushtiponda
+* Backend API Development
+* MongoDB Database Design
+* Business Logic Development
+* Voice Recognition Workflow Integration
+* API Development for Restaurant Operations
 
-Email:
-
-shrushtiponda@gmail.com
+> Project source code is private due to client confidentiality.
 
 ---
 
-## 🎯 Current Focus
+# 📌 Featured Projects
 
-- Building production-ready Backend APIs
-- Learning System Design
-- Looking for Freelance Backend Projects
+## 🚀 Employee Management API
 
+Production-ready Employee Management REST API built using **Node.js**, **Express.js**, and **MongoDB**.
 
+### Features
+
+* JWT Authentication
+* Role-based Authorization
+* Employee CRUD
+* Search
+* Sorting
+* Filtering
+* Request Validation
+* Global Error Handling
+* MongoDB Integration
+* Secure Password Hashing
+
+### Repository
+
+🔗 https://github.com/shrushtiponda/employee-management-api
+
+---
+
+## 📝 Notes API
+
+RESTful Notes Management API built using **Node.js**, **Express.js**, and **MongoDB**.
+
+### Features
+
+* JWT Authentication
+* Notes CRUD Operations
+* MVC Architecture
+* Request Validation
+* Global Error Handling
+* MongoDB Integration
+
+### Repository
+
+🔗 https://github.com/shrushtiponda/notes-api
+
+---
+
+# 🌱 Currently Learning
+
+* System Design
+* Scalable Backend Architecture
+* Performance Optimisation
+* Redis
+* Queue-based Processing
+* Production Backend Best Practices
+
+---
+
+# 🤝 Available For
+
+✅ Backend API Development
+
+✅ REST API Integration
+
+✅ Authentication & Authorization
+
+✅ MongoDB Development
+
+✅ Bug Fixing
+
+✅ Remote Freelance Projects
+
+---
+
+# 📫 Connect With Me
+
+### LinkedIn
+
+🔗 https://www.linkedin.com/in/shrushtiponda/
+
+### GitHub
+
+🔗 https://github.com/shrushtiponda
+
+### Email
+
+📧 [shrushtiponda@gmail.com](mailto:shrushtiponda@gmail.com)
