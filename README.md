@@ -1,7 +1,7 @@
 # <h1 align="center">Hi 👋, I'm Shrushti Ponda</h1>
 
 <h3 align="center">
-Node.js Backend Developer | Express.js | MongoDB | REST APIs
+Backend Developer | Node.js • Express.js • MongoDB • REST APIs
 </h3>
 
 <p align="center">
@@ -179,9 +179,3 @@ RESTful Notes Management API built using **Node.js**, **Express.js**, and **Mong
 ### Email
 
 📧 [shrushtiponda@gmail.com](mailto:shrushtiponda@gmail.com)
-
-## 📈 GitHub Stats
-
-![Shrushti's GitHub stats](https://github-readme-stats.vercel.app/api?username=shrushtiponda&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shrushtiponda&layout=compact&theme=transparent)
