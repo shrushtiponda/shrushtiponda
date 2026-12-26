@@ -113,17 +113,18 @@ A RESTful backend application for secure personal notes management.
 
 ---
 
-## 🤖 Multimodal RAG Application
+## 🤖 Insight RAG — Multimodal RAG Application
 
-A practical AI application for document processing, information retrieval and LLM-powered question answering.
+An AI-powered application for document processing, intelligent information retrieval and context-aware question answering.
 
 ### Key Features
 
-* Document upload and processing
-* Vector-based information retrieval
-* LLM-generated answers with sources
+* Multimodal document upload and processing
+* Vector-based semantic search
+* LLM-generated answers with source references
 * FastAPI backend services
 * Gemini API and Pinecone integration
+
 
 ---
 
